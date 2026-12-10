@@ -114,8 +114,12 @@ section{padding:clamp(52px,7vw,88px) 0}
 .kicker{font-weight:500;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:16px}
 .hero h1{margin-bottom:18px;max-width:16ch}
 .hero h1 em{font-style:italic;font-weight:500;color:var(--gold-soft)}
-.hero h1{text-transform:uppercase;letter-spacing:.02em;font-size:clamp(2.1rem,4.6vw,3.1rem);max-width:none}
-.hero .sub{font-family:var(--serif);font-weight:500;font-size:clamp(1.3rem,2.4vw,1.6rem);line-height:1.3;color:var(--on-ink);max-width:30ch;margin-bottom:14px}
+.hero h1{text-transform:uppercase;letter-spacing:.015em;font-size:clamp(2.05rem,5vw,3.5rem);line-height:1.04;max-width:none;margin-bottom:26px}
+.hero .sub{font-family:var(--serif);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(1.02rem,1.6vw,1.2rem);line-height:1.4;color:var(--on-ink);max-width:40ch;text-wrap:balance;margin-bottom:20px;padding-left:18px;border-left:2px solid var(--gold)}
+.hero .lead{margin-bottom:30px}
+.hero .kicker{display:flex;align-items:center;gap:12px;font-size:.82rem;letter-spacing:.14em;margin-bottom:20px}
+.hero .kicker::before{content:"";width:28px;height:1px;background:var(--gold);flex:none}
+@media (max-width:559px){.hero .kicker{font-size:.72rem;letter-spacing:.1em}}
 .hero .lead{color:var(--on-ink-muted);max-width:52ch;margin-bottom:28px}
 .actions{display:flex;flex-direction:column;gap:12px;margin-bottom:20px}
 @media (min-width:560px){.actions{flex-direction:row;align-items:center;gap:14px}}
@@ -279,7 +283,7 @@ section{padding:clamp(52px,7vw,88px) 0}
   <div class="wrap">
     <div class="grid">
       <div>
-        <p class="kicker">Execução fiscal · Defesa de pessoas e empresas</p>
+        <p class="kicker">Defesa em execução fiscal</p>
         <h1>Recebeu uma <em>execução fiscal</em>?</h1>
         <p class="sub">Não pague um centavo a mais de tributo além do que a lei exige.</p>
         <p class="lead">Antes de pagar ou parcelar, saiba se a cobrança está correta e quais defesas você tem.</p>
